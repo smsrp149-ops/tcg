@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCG · Ta com Global · Réalisations</title>
+<meta name="description" content="TCG, agence de communication à Lomé : identités visuelles, pubs vidéo, motion design et contenus réseaux.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TCG · Ta com Global · Réalisations">
+<meta property="og:description" content="Agence de communication à Lomé : identités visuelles, pubs vidéo, motion design et contenus réseaux.">
+<meta property="og:image" content="https://smsrp149-ops.github.io/tcg/lib/partage.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="lib/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#3B5A2C;--profond:#24381B;--pierre:#ECEAE4;--clair:#F4F2ED;--noir:#111;--nuit:#0C0F0B}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Jost,"Segoe UI",system-ui,sans-serif;color:var(--noir);background:var(--clair);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+/* en-tete */
+.tete{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;gap:28px;padding:18px 4vw;transition:color .4s}
+.tete .logo{width:96px;height:38px;display:block}
+.tete nav{margin-left:auto;display:flex;gap:26px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.tete nav a{text-decoration:none;opacity:.8}.tete nav a:hover{opacity:1}
+body.sombre .tete{color:#fff}
+body.haut .wa{opacity:0;transform:translateY(20px);pointer-events:none}
+.wa{transition:opacity .4s,transform .4s;position:fixed;right:22px;bottom:22px;z-index:40;display:flex;align-items:center;gap:10px;background:var(--vert);color:#fff;text-decoration:none;
+ padding:12px 18px 12px 14px;border-radius:99px;font-size:14px;font-weight:500;box-shadow:0 10px 30px #0003}
+.wa svg{width:22px;height:22px}
+/* anneau */
+#anneau{position:relative;height:100vh;min-height:560px;overflow:hidden;background:var(--clair)}
+#anneau canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#anneau canvas.tire{cursor:grabbing}
+.num{position:absolute;top:0;left:0;font-size:10px;font-weight:500;letter-spacing:.06em;color:#6d6a62;pointer-events:none;transform:translate(-50%,-100%);white-space:nowrap}
+.repere{position:absolute;width:11px;height:11px;border:2px solid var(--vert);background:var(--clair);transform:translate(-50%,-50%);pointer-events:none}
+.accroche{position:absolute;left:4vw;bottom:5vh;max-width:500px;pointer-events:none}
+.accroche h1{display:inline-block;padding:14px 20px 16px;border-radius:22px;
+ background:rgba(255,255,255,.38);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.65),0 10px 30px -18px rgba(17,17,17,.4);margin:0 0 0 -20px;font-size:clamp(22px,2.4vw,36px);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+.accroche h1 span{color:var(--vert)}
+.accroche p{max-width:380px;margin:12px 0 0;font-size:15px;color:#4a4842}
+.compteur{position:absolute;right:4vw;bottom:5vh;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;display:flex;gap:18px}
+.indice{position:absolute;left:50%;bottom:5vh;transform:translateX(-50%);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#77746b}
+/* fiche (detail de l'anneau) */
+#fiche{position:fixed;inset:0;z-index:25;background:var(--clair);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw;
+ padding:96px 6vw 40px;opacity:0;pointer-events:none;transition:opacity .45s}
+#fiche.on{opacity:1;pointer-events:auto}
+#fiche .gauche{display:flex;flex-direction:column;gap:14px;min-height:0}
+#fiche .cadre{flex:1;min-height:0;display:flex;align-items:flex-start}
+#fiche .cadre video,#fiche .cadre img{max-width:100%;max-height:100%;height:100%;object-fit:contain;display:block;background:#ddd}
+#fiche .vignettes{display:flex;gap:10px;flex-wrap:wrap}
+#fiche .vignettes img{width:58px;height:58px;object-fit:cover;cursor:pointer;opacity:.55;transition:opacity .2s;outline:2px solid transparent}
+#fiche .vignettes img.on,#fiche .vignettes img:hover{opacity:1}#fiche .vignettes img.on{outline-color:var(--vert)}
+#fiche .droite{align-self:center;max-width:460px;font-size:13px}
+#fiche .no{font-size:11px;letter-spacing:.14em;color:#77746b;text-transform:uppercase}
+#fiche h2{margin:6px 0 26px;font-size:clamp(30px,3.4vw,52px);line-height:1;font-weight:700;letter-spacing:-.02em}
+#fiche dl{display:grid;grid-template-columns:110px 1fr;gap:8px 18px;margin:0 0 26px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#fiche dt{color:#77746b}#fiche dd{margin:0;font-weight:500}
+#fiche .phrase{font-size:17px;line-height:1.5;margin:0 0 30px;color:#2c2b28}
+.lien{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px;cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;font-family:inherit;color:inherit}
+#fiche .actions{display:flex;gap:28px}
+.vole{position:fixed;z-index:26;object-fit:cover;pointer-events:none;transition:all .7s cubic-bezier(.7,0,.2,1)}
+/* tunnel */
+#tunnel{position:relative;height:760vh;background:var(--nuit);color:#fff}
+#tunnel .colle{position:sticky;top:0;height:100vh;overflow:hidden}
+#tunnel canvas{position:absolute;inset:0;width:100%;height:100%}
+.chap{text-shadow:0 2px 18px rgba(0,0,0,.85);position:absolute;right:6vw;bottom:14vh;text-align:right;opacity:0;transition:opacity .6s,transform .6s;transform:translateY(16px);pointer-events:none}
+.chap.on{opacity:1;transform:none}
+.chap small{font-size:11px;letter-spacing:.16em;color:#bfc7b6;display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.chap small:after{content:"";width:34px;height:1px;background:#bfc7b6}
+.chap b{display:block;font-size:clamp(28px,3.6vw,54px);font-weight:300;letter-spacing:-.01em;margin:6px 0 8px}
+.chap span{font-size:13px;color:#c9cdc3}
+.voile{position:absolute;inset:0;background:linear-gradient(270deg,rgba(12,15,11,.88) 0,rgba(12,15,11,.6) 34%,rgba(12,15,11,0) 60%);opacity:0;transition:opacity .6s;pointer-events:none}
+.voile.on{opacity:1}
+.index{position:absolute;right:6vw;top:11vh;list-style:none;margin:0;padding:0;font-size:12px;line-height:1.8;text-align:right;opacity:0;transition:opacity .6s;pointer-events:none}
+.index.on{opacity:1;pointer-events:auto}
+.index li{cursor:pointer;color:#aab2a2;display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.index li:before{content:"";width:0;height:1px;background:#fff;transition:width .3s}
+.index li.on{color:#fff}.index li.on:before{width:22px}
+.index li i{font-style:normal;font-size:9px;letter-spacing:.12em;color:#d8b25a;text-transform:uppercase}
+.tire{position:absolute;left:5vw;top:14vh;display:flex;opacity:0;transition:opacity .4s;pointer-events:none}
+.tire.on{opacity:1}
+.tire div{flex:1;background-size:calc(var(--n) * 100%) 100%;background-repeat:no-repeat;transform-origin:top;transform:scaleY(0);transition:transform .7s cubic-bezier(.6,0,.2,1)}
+.tire.on div{transform:scaleY(1)}
+.titre-client{position:absolute;right:6vw;bottom:13vh;text-align:right;opacity:0;transition:opacity .5s;max-width:520px}
+.titre-client.on{opacity:1}
+.titre-client small{font-size:11px;letter-spacing:.16em;color:#bfc7b6}
+.titre-client b{display:block;font-size:clamp(36px,5.2vw,84px);font-weight:300;line-height:1;margin:8px 0 10px;letter-spacing:-.02em}
+.titre-client .s{font-size:14px;margin-bottom:6px}.titre-client .p{font-size:15px;font-style:italic;color:#d9ddd3;margin-bottom:22px}
+.titre-client .demo{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:#d8b25a;color:#2d2208;padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.titre-client .actions{display:flex;gap:26px;justify-content:flex-end;font-size:12px}
+/* sections simples */
+.bloc{padding:120px 6vw;background:var(--clair)}
+.bloc h2{font-size:clamp(34px,4.4vw,64px);line-height:1;margin:0 0 50px;font-weight:700;letter-spacing:-.02em;max-width:900px}
+.bloc h2 span{color:var(--vert)}
+/* services : un tambour de mots qui tourne au defilement, et les vraies pieces a cote */
+#services{position:relative;height:520vh;background:var(--clair)}
+#services .colle{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;padding:0 6vw;gap:3vw}
+.sv-gauche{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center}
+.sv-intro{font-size:15px;color:#4a4842;margin:0 0 2vh;max-width:420px}
+.sv-intro b{color:var(--noir);font-weight:500}
+.scene{position:relative;height:46vh;perspective:1100px;perspective-origin:50% 50%;
+ -webkit-mask-image:linear-gradient(transparent,#000 24%,#000 76%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 76%,transparent)}
+.tambour{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.tambour li{list-style:none;position:absolute;left:0;right:0;top:50%;height:1.1em;margin-top:-.55em;font-size:clamp(36px,4.5vw,78px);font-weight:700;letter-spacing:-.035em;line-height:1.1;
+ white-space:nowrap;backface-visibility:hidden;transform-origin:50% 50% 0;color:var(--noir)}
+.tambour li em{font-style:normal;color:var(--vert)}
+.sv-texte{min-height:7.5em;margin-top:2vh;max-width:460px}
+.sv-texte p{margin:0 0 16px;font-size:17px;line-height:1.55;color:#2c2b28;transition:opacity .45s,transform .45s}
+.sv-texte a{font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--vert);transition:opacity .45s}
+.sv-texte.change p,.sv-texte.change a{opacity:0;transform:translateY(8px)}
+.sv-fil{position:absolute;left:0;bottom:7vh;display:flex;gap:8px}
+.sv-fil i{width:26px;height:3px;border-radius:3px;background:#d3d0c7;transition:background .4s,width .4s}
+.sv-fil i.on{background:var(--vert);width:44px}
+.sv-droite{position:relative;height:72vh}
+.sv-droite figure{position:absolute;margin:0;left:50%;top:50%;border-radius:16px;overflow:hidden;background:#ddd;
+ box-shadow:0 30px 60px -30px rgba(17,17,17,.5);transition:transform .9s cubic-bezier(.2,.75,.15,1),opacity .6s;will-change:transform}
+.sv-droite figure img,.sv-droite figure video{display:block;width:100%;height:100%;object-fit:cover}
+.etapes{position:absolute;left:6vw;right:6vw;bottom:0;display:none}
+@media (max-width:860px){
+ #services{height:520vh}
+ #services .colle{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:84px 6vw 0;gap:0;align-items:start}
+ .sv-gauche{height:auto}.scene{height:26vh}.tambour li{font-size:clamp(30px,9vw,44px)}
+ .sv-texte{min-height:6.5em}.sv-texte p{font-size:15px}.sv-fil{position:static;margin-top:8px}
+ .sv-droite{height:40vh;transform:scale(.6);transform-origin:50% 55%}
+}
+#contact{position:relative;margin-top:-135vh;z-index:6;background:var(--profond);color:#fff;min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;padding:80px 0 34px}
+.defile{display:flex;width:max-content;animation:defile 60s linear infinite;font-size:clamp(28px,3.4vw,52px);font-weight:300;letter-spacing:-.01em;color:#9DBB7E;opacity:.55;white-space:nowrap}
+.defile span{display:inline-flex;align-items:center;gap:.7em;padding-right:.7em}
+.defile span::after{content:"";width:.38em;height:.38em;border:2px solid currentColor;border-radius:50%}
+@keyframes defile{to{transform:translateX(-50%)}}
+.ct-milieu{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6vw;padding:0 6vw}
+#contact h2{font-size:clamp(52px,8.6vw,148px);line-height:.9;margin:0 0 30px;font-weight:700;letter-spacing:-.04em}
+#contact h2 span{color:#9DBB7E;display:block}
+#contact .ct-phrase{margin:0;max-width:440px;font-size:18px;line-height:1.5;color:#c9d3bf}
+.badge{position:relative;display:block;width:clamp(190px,17vw,260px);aspect-ratio:1;border-radius:50%;color:#fff;text-decoration:none;transition:transform .5s cubic-bezier(.2,.75,.15,1)}
+.badge:hover{transform:scale(1.06)}
+.badge svg.tour{position:absolute;inset:0;width:100%;height:100%;animation:tour 18s linear infinite}
+.badge:hover svg.tour{animation-duration:7s}
+@keyframes tour{to{transform:rotate(360deg)}}
+.badge text{font:500 12px Jost,sans-serif;text-transform:uppercase;fill:#e7eedf}
+.badge .coeur{position:absolute;inset:23%;border-radius:50%;background:#fff;color:var(--profond);display:grid;place-items:center;box-shadow:0 20px 50px -20px #000a}
+.badge .coeur svg{width:38%;height:38%}
+.ct-bas{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding:0 6vw}
+.ct-bas .logo-g{width:150px;height:60px;color:#fff;display:block}
+.ct-infos{display:flex;gap:44px;font-size:13px;color:#9fae93;letter-spacing:.04em}
+.ct-infos a,.ct-infos b{display:block;color:#fff;font-weight:500;font-size:16px;text-decoration:none;margin-top:4px;letter-spacing:0}
+body.fin .wa{opacity:0;transform:translateY(20px);pointer-events:none}
+/* passage services -> contact : le vert monte depuis les realisations */
+.sv-flot{position:absolute;inset:0;background:var(--profond);clip-path:circle(0 at 50% 115%);pointer-events:none;z-index:5}
+@media (max-width:860px){
+ .ct-milieu{grid-template-columns:1fr;gap:40px}.badge{justify-self:start;width:170px}
+ .ct-infos{flex-wrap:wrap;gap:26px}
+}
+@media (max-width:760px){
+ .tete nav{display:none}
+ #fiche{grid-template-columns:1fr;padding:80px 6vw 30px;overflow:auto}
+ #fiche .cadre{height:48vh;flex:none}
+ .index{top:9vh;right:0;left:0;display:flex;gap:16px;overflow-x:auto;padding:0 6vw;white-space:nowrap;line-height:2}
+ .index li{flex:none}.index li:before{display:none}.index li.on{border-bottom:1px solid #fff}
+ .tire{left:6vw;top:15vh}
+ .compteur{bottom:auto;top:84px}
+ .voile{background:linear-gradient(0deg,rgba(12,15,11,.92) 0,rgba(12,15,11,.7) 40%,rgba(12,15,11,0) 62%)}
+ .titre-client b{font-size:40px}
+ .accroche{bottom:11vh}.indice{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="tete">
+ <a href="#anneau" aria-label="TCG, accueil"><span class="logo" id="logo"></span></a>
+ <nav><a href="#tunnel">Réalisations</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<a class="wa" href="https://wa.me/22872059870" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+ <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+ Parlons-en
+</a>
+
+<section id="anneau" aria-label="Nos réalisations en vidéo">
+ <canvas id="c1"></canvas>
+ <div id="nums"></div><div class="repere" id="repere"></div>
+ <div class="accroche"><h1>Ta com, de l'idée à l'écran, <span>au niveau des plus grands.</span></h1>
+  <p>Identités visuelles, pubs vidéo et motion design. Lomé, et partout ailleurs.</p></div>
+ <div class="indice">Glisse pour tourner · clique pour ouvrir</div>
+ <div class="compteur"><span id="cpt">01 / 08</span><span id="cptNom"></span></div>
+</section>
+
+<div id="fiche" aria-hidden="true">
+ <div class="gauche"><div class="cadre" id="ficheCadre"></div><div class="vignettes" id="ficheVign"></div></div>
+ <div class="droite">
+  <div class="no" id="ficheNo"></div><h2 id="ficheNom"></h2>
+  <dl><dt>Secteur</dt><dd id="fSect"></dd><dt>Ville</dt><dd id="fVille"></dd><dt>Livré</dt><dd id="fLivre"></dd></dl>
+  <p class="phrase" id="fPhrase"></p>
+  <div class="actions"><button class="lien" id="retour">Retour à l'anneau</button><a class="lien" id="fDossier" href="#tunnel">Voir le dossier →</a></div>
+ </div>
+</div>
+
+<section id="tunnel" aria-label="Tous les projets">
+ <div class="colle">
+  <canvas id="c2"></canvas>
+  <div class="chap" data-a=".04" data-b=".26"><small>01 / 03</small><b>Chaque carte est un projet.</b><span>Identités, pubs, catalogues : un seul couloir.</span></div>
+  <div class="chap" data-a=".32" data-b=".54"><small>02 / 03</small><b>Fait ici, au niveau du monde.</b><span>Lomé, Libreville, Cinkassé, et la suite.</span></div>
+  <div class="chap" data-a=".6" data-b=".78"><small>03 / 03</small><b>Tire-en un du mur.</b><span>Au bout du couloir, chaque marque t'attend.</span></div>
+  <div class="voile" id="voile"></div><ul class="index" id="index"></ul>
+  <div class="tire" id="tire"></div>
+  <div class="titre-client" id="tc"></div>
+ </div>
+</section>
+
+<section id="services" aria-label="Services">
+ <div class="colle">
+  <div class="sv-gauche">
+   <p class="sv-intro">Ce qu'on fait pour <b>ta marque</b> :</p>
+   <div class="scene"><ul class="tambour" id="tambour"></ul></div>
+   <div class="sv-texte" id="svTexte"></div>
+   <div class="sv-fil" id="svFil"></div>
+  </div>
+  <div class="sv-droite" id="svDroite"></div>
+  <div class="sv-flot" id="svFlot"></div>
+ </div>
+</section>
+
+<section id="contact" aria-label="Contact">
+ <div class="defile" aria-hidden="true"><span>Mains &amp; Merveilles</span> <span>Technique Plomberie</span> <span>Elite Network</span> <span>Chap-Chap Food</span> <span>Polyfoam</span> <span>Koba BTP</span> <span>Africa Secret</span> <span>Le Bol de Floriane</span> <span>FAD-PLUG</span><span>Mains &amp; Merveilles</span> <span>Technique Plomberie</span> <span>Elite Network</span> <span>Chap-Chap Food</span> <span>Polyfoam</span> <span>Koba BTP</span> <span>Africa Secret</span> <span>Le Bol de Floriane</span> <span>FAD-PLUG</span></div>
+ <div class="ct-milieu">
+  <div>
+   <h2>Parlons de <span>ta com.</span></h2>
+   <p class="ct-phrase">Un message suffit : dis-nous ce que tu vends, on te montre ce qu'on peut en faire.</p>
+  </div>
+  <a class="badge" href="https://wa.me/22872059870" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+   <svg class="tour" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cercle" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+    <text><textPath href="#cercle" textLength="502" lengthAdjust="spacing">Écrire sur WhatsApp · Parlons-en · Écrire sur WhatsApp · Parlons-en ·</textPath></text></svg>
+   <span class="coeur"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>
+  </a>
+ </div>
+ <div class="ct-bas">
+  <span class="logo-g" id="logoBas"></span>
+  <div class="ct-infos">
+   <div>Téléphone<a href="tel:+22872059870">+228 72 05 98 70</a></div>
+   <div>Basés à<b>Lomé, Togo</b></div>
+   <div>© 2026<b>Ta com Global</b></div>
+  </div>
+ </div>
+</section>
+
+<script src="data.js"></script>
+<script type="module">
+import * as THREE from './lib/three.module.min.js';
+const D = window.TCG, byId = Object.fromEntries(D.clients.map(c => [c.id, c]));
+const pad = n => String(n).padStart(2, '0');
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const ease = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
+fetch('lib/logo.svg').then(r => r.text()).then(s => document.getElementById('logo').innerHTML = s.replace('<svg', '<svg width="100%" height="100%"'));
+
+/* ===================== 1. L'ANNEAU (Print Ring) ===================== */
+const c1 = document.getElementById('c1');
+const r1 = new THREE.WebGLRenderer({ canvas: c1, antialias: true, alpha: true });
+r1.setPixelRatio(Math.min(devicePixelRatio, 2));
+const s1 = new THREE.Scene();
+const cam1 = new THREE.PerspectiveCamera(40, 1, .1, 100);
+const ring = new THREE.Group(); s1.add(ring);
+const R = 7, SLOTS = 16, CW = 2.25, CH = 3.25, STEP = Math.PI * 2 / SLOTS;
+const geo = new THREE.PlaneGeometry(CW, CH);
+const vids = D.ring.map(r => {
+  const v = document.createElement('video');
+  Object.assign(v, { src: r.src, muted: true, loop: true, playsInline: true, autoplay: true, preload: 'auto' });
+  v.setAttribute('playsinline', ''); v.play().catch(() => {});
+  const t = new THREE.VideoTexture(v); t.colorSpace = THREE.SRGBColorSpace;
+  v.addEventListener('loadedmetadata', () => {           // recadrage "cover" en 3:4
+    const a = v.videoWidth / v.videoHeight, k = CW / CH;
+    if (a > k) { t.repeat.set(k / a, 1); t.offset.set((1 - k / a) / 2, 0); } else { t.repeat.set(1, a / k); t.offset.set(0, (1 - a / k) / 2); }
+  });
+  return { v, t };
+});
+const dos = new THREE.MeshBasicMaterial({ color: 0xd9d5cc });
+const cartes = [];
+for (let i = 0; i < SLOTS; i++) {
+  const k = i % D.ring.length, g = new THREE.Group();
+  const face = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: vids[k].t, transparent: true }));
+  const verso = new THREE.Mesh(geo, dos); verso.rotation.y = Math.PI; verso.position.z = -.01;
+  g.add(face, verso);
+  const a = i * STEP;
+  g.position.set(Math.sin(a) * R, 0, -Math.cos(a) * R);
+  g.lookAt(0, 0, 0);
+  g.rotateZ((Math.sin(i * 7.3) * 2.2) * Math.PI / 180);     // tirages accroches un peu de travers
+  g.rotateY((Math.cos(i * 3.1) * 3) * Math.PI / 180);
+  g.userData = { i, k, base: g.position.clone() };
+  face.userData.carte = g; ring.add(g); cartes.push(g);
+}
+// rail en pointilles au-dessus des tirages
+{
+  const n = 220, p = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; p.set([Math.sin(a) * R, CH / 2 + .42, -Math.cos(a) * R], i * 3); }
+  const cv = document.createElement('canvas'); cv.width = cv.height = 32; const x = cv.getContext('2d');
+  x.fillStyle = '#b9b4a8'; x.beginPath(); x.arc(16, 16, 13, 0, 7); x.fill();
+  const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(p, 3));
+  ring.add(new THREE.Points(bg, new THREE.PointsMaterial({ size: .075, map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false })));
+}
+const nums = document.getElementById('nums'), repere = document.getElementById('repere');
+const etiquettes = cartes.map(c => { const s = document.createElement('div'); s.className = 'num'; s.textContent = pad(c.userData.k + 1); nums.appendChild(s); return s; });
+
+let rot = 0, vit = 0, tirage = false, dernierX = 0, bouge = 0, actif = 0, fiche = false;
+function taille1() {
+  const w = c1.clientWidth, h = c1.clientHeight; r1.setSize(w, h, false);
+  cam1.aspect = w / h; cam1.fov = w / h < .9 ? 50 : 46; cam1.updateProjectionMatrix();
+  cam1.position.set(0, 2.5, w / h < .9 ? 5.6 : 5.2); cam1.lookAt(0, -1.15, -R);
+}
+c1.addEventListener('pointerdown', e => { tirage = true; dernierX = e.clientX; bouge = 0; c1.classList.add('tire'); c1.setPointerCapture(e.pointerId); });
+c1.addEventListener('pointermove', e => { if (!tirage) return; const dx = e.clientX - dernierX; dernierX = e.clientX; bouge += Math.abs(dx); vit = dx * .0042; rot += vit; });
+c1.addEventListener('pointerup', e => { tirage = false; c1.classList.remove('tire'); if (bouge < 6) clic1(e); });
+addEventListener('keydown', e => { if (fiche) { if (e.key === 'Escape') fermer(); return; }
+  if (e.key === 'ArrowRight') vit = -.05; if (e.key === 'ArrowLeft') vit = .05; });
+
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+function clic1(e) {
+  const b = c1.getBoundingClientRect(); ptr.set((e.clientX - b.left) / b.width * 2 - 1, -(e.clientY - b.top) / b.height * 2 + 1);
+  ray.setFromCamera(ptr, cam1);
+  const h = ray.intersectObjects(cartes.map(c => c.children[0]))[0];
+  if (h) ouvrir(h.object.userData.carte);
+}
+function boite(g) {   // rectangle a l'ecran d'une carte
+  const pts = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => new THREE.Vector3(x * CW / 2, y * CH / 2, 0).applyMatrix4(g.matrixWorld).project(cam1));
+  const b = c1.getBoundingClientRect(), xs = pts.map(p => (p.x + 1) / 2 * b.width + b.left), ys = pts.map(p => (1 - p.y) / 2 * b.height + b.top);
+  return { x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+}
+const F = id => document.getElementById(id);
+function remplir(c, k) {
+  F('ficheNo').textContent = `N° ${pad(k + 1)} / ${pad(D.ring.length)}`;
+  F('ficheNom').textContent = c.nom; F('fSect').textContent = c.secteur; F('fVille').textContent = c.ville; F('fLivre').textContent = c.livre;
+  F('fPhrase').textContent = c.phrase;
+  F('fDossier').onclick = null; F('fDossier').href = 'dossier.html?c=' + c.id;
+  const vg = F('ficheVign'); vg.innerHTML = '';
+  const pr = c.pieces.find(p => p.id === D.ring[k].piece);
+  const tous = [{ video: D.ring[k].src, img: pr.img }].concat(c.pieces.filter(p => p !== pr).map(p => ({ img: p.img })));
+  tous.forEach((m, j) => { const im = document.createElement('img'); im.src = m.img;
+    im.alt = ''; if (!j) im.className = 'on';
+    im.onclick = () => { vg.querySelectorAll('img').forEach(x => x.classList.remove('on')); im.classList.add('on'); montrer(m); }; vg.appendChild(im); });
+}
+function montrer(m) {
+  const cadre = F('ficheCadre'); cadre.innerHTML = '';
+  if (m.video) { const v = document.createElement('video'); Object.assign(v, { src: m.video, muted: true, loop: true, autoplay: true, playsInline: true }); cadre.appendChild(v); v.play().catch(() => {}); }
+  else { const i = document.createElement('img'); i.src = m.img; i.alt = ''; cadre.appendChild(i); }
+}
+function ouvrir(g) {
+  const k = g.userData.k, c = byId[D.ring[k].client]; if (!c) return;
+  fiche = true; const de = boite(g);
+  remplir(c, k); montrer({ video: D.ring[k].src });
+  const vol = document.createElement('video'); Object.assign(vol, { src: D.ring[k].src, muted: true, autoplay: true, loop: true, playsInline: true });
+  vol.className = 'vole'; Object.assign(vol.style, { left: de.x + 'px', top: de.y + 'px', width: de.w + 'px', height: de.h + 'px' });
+  document.body.appendChild(vol); vol.play().catch(() => {});
+  dispersion = 1;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const cible = F('ficheCadre').getBoundingClientRect(), a = 9 / 16, hh = cible.height, ww = Math.min(cible.width, hh * a);
+    Object.assign(vol.style, { left: cible.left + 'px', top: cible.top + 'px', width: ww + 'px', height: hh + 'px' });
+  }));
+  setTimeout(() => { F('fiche').classList.add('on'); F('fiche').setAttribute('aria-hidden', 'false'); }, 380);
+  setTimeout(() => vol.remove(), 900);
+}
+function fermer() { fiche = false; dispersion = 0; F('fiche').classList.remove('on'); F('fiche').setAttribute('aria-hidden', 'true'); F('ficheCadre').innerHTML = ''; }
+F('retour').onclick = fermer;
+
+let dispersion = 0, disp = 0;
+const vTmp = new THREE.Vector3();
+function anneau(dt) {
+  if (!tirage) { vit *= Math.pow(.92, dt * 60); rot += vit + (fiche ? 0 : -.0011 * dt * 60); }
+  ring.rotation.y = rot;
+  disp += (dispersion - disp) * Math.min(1, dt * 5);
+  cartes.forEach(g => { g.position.y = g.userData.base.y + disp * (3.5 + (g.userData.i % 3)); g.children[0].material.opacity = 1 - disp; });
+  // carte la plus en face = active
+  let best = 1e9;
+  cartes.forEach(g => { g.getWorldPosition(vTmp); const d = Math.abs(Math.atan2(vTmp.x, -vTmp.z)); if (d < best) { best = d; actif = g.userData.k; } });
+  F('cpt').textContent = `${pad(actif + 1)} / ${pad(D.ring.length)}`;
+  F('cptNom').textContent = (byId[D.ring[actif].client] || {}).nom || '';
+  const b = c1.getBoundingClientRect();
+  cartes.forEach((g, i) => {
+    vTmp.set(0, CH / 2 + .62, 0).applyMatrix4(g.matrixWorld);
+    const devant = vTmp.clone().applyMatrix4(cam1.matrixWorldInverse).z < -1;
+    vTmp.project(cam1);
+    const s = etiquettes[i]; s.style.opacity = devant && !disp ? 1 : 0;
+    s.style.transform = `translate(${(vTmp.x + 1) / 2 * b.width - 0}px,${(1 - vTmp.y) / 2 * b.height}px) translate(-50%,-100%)`;
+  });
+  const g = cartes.reduce((a, g) => { g.getWorldPosition(vTmp); const d = Math.abs(Math.atan2(vTmp.x, -vTmp.z)); return d < a[0] ? [d, g] : a; }, [9, null])[1];
+  vTmp.set(0, CH / 2 + .42, 0).applyMatrix4(g.matrixWorld).project(cam1);
+  repere.style.left = (vTmp.x + 1) / 2 * b.width + 'px'; repere.style.top = (1 - vTmp.y) / 2 * b.height + 'px'; repere.style.opacity = disp ? 0 : 1;
+  r1.render(s1, cam1);
+}
+
+/* ===================== 2. LE COULOIR (The Long Look) ===================== */
+const c2 = document.getElementById('c2');
+const r2 = new THREE.WebGLRenderer({ canvas: c2, antialias: true, powerPreference: 'high-performance' });
+r2.setPixelRatio(Math.min(devicePixelRatio, 1.5)); r2.setClearColor(0x0c0f0b);
+const s2 = new THREE.Scene(); s2.fog = new THREE.FogExp2(0x0c0f0b, .03);
+const cam2 = new THREE.PerspectiveCamera(58, 1, .1, 120); window.__cam2 = cam2;
+const pieces = D.clients.flatMap(c => c.pieces.map(p => ({ ...p, client: c.id })));
+const A = window.ATLAS, HAUT = new THREE.Vector3(0, 1, 0);
+// une seule texture (planche des 43 images) et un seul dessin par groupe de cartes
+const atlas = new THREE.TextureLoader().load(A.src);
+atlas.colorSpace = THREE.SRGBColorSpace; atlas.anisotropy = Math.min(8, r2.capabilities.getMaxAnisotropy());
+const f = v => Number(v).toFixed(5);
+function matiere() {
+  const m = new THREE.MeshBasicMaterial({ map: atlas, side: THREE.DoubleSide });
+  m.onBeforeCompile = sh => {
+    sh.vertexShader = 'attribute float aCell;\n' + sh.vertexShader.replace('#include <uv_vertex>', `#include <uv_vertex>
+      float cx = mod(aCell, ${f(A.cols)}), cy = floor(aCell / ${f(A.cols)});
+      vec2 q = vec2(${f(A.pad)}, ${f(A.padY)}) + uv * (1.0 - 2.0 * vec2(${f(A.pad)}, ${f(A.padY)}));
+      vMapUv = vec2((cx + q.x) / ${f(A.cols)}, 1.0 - (cy + 1.0 - q.y) / ${f(A.rows)});`);
+  };
+  return m;
+}
+const W2 = 1.6, H2 = 1.2;
+function groupe(liste) {             // liste de { m: Matrix4, cell }
+  const g = new THREE.PlaneGeometry(W2, H2);
+  g.setAttribute('aCell', new THREE.InstancedBufferAttribute(new Float32Array(liste.map(x => x.cell)), 1));
+  const im = new THREE.InstancedMesh(g, matiere(), liste.length);
+  liste.forEach((x, i) => im.setMatrixAt(i, x.m)); im.instanceMatrix.needsUpdate = true; im.computeBoundingSphere();
+  return im;
+}
+// un chemin doux : une longue ligne droite, puis un seul virage large vers la salle
+const chemin = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(0, 0, 16), new THREE.Vector3(0, 0, 4), new THREE.Vector3(0, 0, -8),
+  new THREE.Vector3(3, 0, -19), new THREE.Vector3(10, 0, -28), new THREE.Vector3(19, 0, -33), new THREE.Vector3(27, 0, -35)], false, 'centripetal');
+const LONG = chemin.getLength(), SALLE = chemin.getPointAt(1), RS = 10, RT = 2.7;
+const FIN = chemin.getTangentAt(1);
+// couloir : anneaux de cartes alignees en colonnes
+const cartesC = []; let nb = 0;
+{
+  const mx = new THREE.Matrix4(), q = new THREE.Quaternion(), ax = new THREE.Vector3(), ay = new THREE.Vector3(), az = new THREE.Vector3(), un = new THREE.Vector3(1, 1, 1);
+  const PAS = (W2 + .12) / LONG;
+  for (let u = .1; u < .84; u += PAS) {
+    const p = chemin.getPointAt(u), t = chemin.getTangentAt(u);
+    const cote = new THREE.Vector3().crossVectors(t, HAUT).normalize();
+    const ouvre = clamp((u - .68) / .16, 0, 1), rr = RT + ouvre * ouvre * 4.2, n = 13;
+    for (let j = 0; j < n; j++) {
+      const a = j / n * Math.PI * 2 + .25;
+      if (Math.sin(a) < -.6) continue;                         // pas de cartes au sol
+      const rad = cote.clone().multiplyScalar(Math.cos(a)).addScaledVector(HAUT, Math.sin(a));
+      az.copy(rad).negate(); ax.copy(t); ay.crossVectors(az, ax).normalize(); ax.crossVectors(ay, az).normalize();
+      if (ay.y < -.2) { ay.negate(); ax.negate(); }             // images toujours a l'endroit
+      mx.makeBasis(ax, ay, az); q.setFromRotationMatrix(mx);
+      cartesC.push({ m: new THREE.Matrix4().compose(p.clone().addScaledVector(rad, rr), q.clone(), un), cell: nb++ % pieces.length });
+    }
+  }
+}
+s2.add(groupe(cartesC));
+// la salle ronde : 3 rangees, une ouverture du cote du couloir, un sol eclaire
+const salle = new THREE.Group(); salle.position.copy(SALLE); s2.add(salle);
+const murClients = [];
+{
+  const liste = [], o = new THREE.Object3D(), entree = Math.atan2(-FIN.x, -FIN.z);
+  for (let row = 0; row < 3; row++) {
+    const n = 26;
+    for (let j = 0; j < n; j++) {
+      const a = j / n * Math.PI * 2 + row * .12, k = (j + row * n) % pieces.length;
+      const d = Math.atan2(Math.sin(a - entree), Math.cos(a - entree));
+      if (Math.abs(d) < .42) continue;                          // ouverture vers le couloir
+      o.position.set(Math.sin(a) * RS, -.6 + row * 2.05, Math.cos(a) * RS); o.scale.setScalar(1.55);
+      o.lookAt(0, -.6 + row * 2.05, 0); o.updateMatrix();
+      liste.push({ m: o.matrix.clone(), cell: k }); murClients.push(pieces[k].client);
+    }
+  }
+  var murs = groupe(liste); salle.add(murs);
+  const cv = document.createElement('canvas'); cv.width = cv.height = 512; const x = cv.getContext('2d');
+  const gr = x.createRadialGradient(256, 256, 10, 256, 256, 256); gr.addColorStop(0, '#e9e6dd'); gr.addColorStop(.45, '#8f8d84'); gr.addColorStop(1, '#141612');
+  x.fillStyle = gr; x.fillRect(0, 0, 512, 512);
+  const sol = new THREE.Mesh(new THREE.CircleGeometry(RS, 64), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv) }));
+  sol.rotation.x = -Math.PI / 2; sol.position.y = -1.9; salle.add(sol);
+}
+const tunnel = F('tunnel'), chaps = [...document.querySelectorAll('.chap')];
+let p2 = 0, ps = 0, choix = null;
+function taille2() { const w = c2.clientWidth, h = c2.clientHeight; r2.setSize(w, h, false); cam2.aspect = w / h; cam2.fov = w / h < .9 ? 72 : 58; cam2.updateProjectionMatrix(); }
+const doux = t => t * t * (3 - 2 * t);
+const dirA = new THREE.Vector3(), dirB = new THREE.Vector3(), cible = new THREE.Vector3();
+function couloir(dt) {
+  const b = tunnel.getBoundingClientRect(), total = tunnel.offsetHeight - innerHeight;
+  p2 = clamp(-b.top / total, 0, 1);
+  const ct = F('contact').getBoundingClientRect();
+  document.body.classList.toggle('sombre', (b.top < 60 && b.bottom > 60) || window.__sombreSv || ct.top < 60);
+  document.body.classList.toggle('fin', ct.top < innerHeight * .75);
+  document.body.classList.toggle('haut', scrollY < innerHeight * .6 && !fiche);
+  if (b.bottom < 0 || b.top > innerHeight) { ps = p2; return; }
+  // UNE seule valeur lissee pilote tout : position, regard, textes
+  ps += (p2 - ps) * (1 - Math.exp(-dt * 3.5));
+  const u = doux(clamp(ps / .8, 0, 1));
+  const pos = chemin.getPointAt(u);
+  dirA.copy(chemin.getTangentAt(u)); dirB.copy(chemin.getTangentAt(Math.min(1, u + .06)));
+  dirA.add(dirB).setY(0).normalize();
+  dirA.applyAxisAngle(HAUT, -1.0 * doux(clamp((ps - .8) / .2, 0, 1)));   // dans la salle : on tourne doucement vers le mur
+  cam2.position.set(pos.x, .1, pos.z);
+  cam2.lookAt(cible.copy(cam2.position).add(dirA));
+  chaps.forEach(c => c.classList.toggle('on', ps > +c.dataset.a && ps < +c.dataset.b));
+  const dansSalle = ps > .82;
+  F('index').classList.toggle('on', dansSalle); F('voile').classList.toggle('on', dansSalle);
+  if (dansSalle && !choix) choisir(D.clients[0].id);
+  if (!dansSalle && choix) { choix = null; F('tire').classList.remove('on'); F('tc').classList.remove('on'); }
+  salle.rotation.y += dt * .02;
+  r2.render(s2, cam2);
+}
+const idx = F('index');
+D.clients.forEach(c => { const li = document.createElement('li'); li.dataset.id = c.id;
+  li.innerHTML = (c.demo ? '<i>démo</i>' : '') + c.nom; li.onclick = () => choisir(c.id); idx.appendChild(li); });
+function choisir(id) {
+  const c = byId[id]; choix = id;
+  idx.querySelectorAll('li').forEach(l => l.classList.toggle('on', l.dataset.id === id));
+  const tire = F('tire'), img = c.pieces[0].img, n = 9;
+  tire.classList.remove('on');
+  const im = new Image(); im.src = img; im.onload = () => { const a = im.naturalWidth / im.naturalHeight, mob = innerWidth < 760, h = Math.min(innerHeight * (mob ? .42 : .68), innerWidth * (mob ? .88 : .44) / a);
+    tire.style.height = h + 'px'; tire.style.width = h * a + 'px'; };
+  tire.innerHTML = Array.from({ length: n }, (_, i) => `<div style="--n:${n};background-image:url('${img}');background-position:${i / (n - 1) * 100}% 50%;transition-delay:${i * 45}ms"></div>`).join('');
+  F('tc').classList.remove('on');
+  F('tc').innerHTML = `${c.demo ? '<span class="demo">Projet de démonstration</span>' : ''}<small>${pad(D.clients.indexOf(c) + 1)} / ${pad(D.clients.length)}</small>
+    <b>${c.nom}</b><div class="s">${c.secteur} · ${c.ville}</div><div class="p">« ${c.phrase} »</div>
+    <div class="actions"><a class="lien" href="dossier.html?c=${c.id}">Voir le dossier →</a><span style="opacity:.6">${c.pieces.length} pièce${c.pieces.length > 1 ? 's' : ''}</span></div>`;
+  requestAnimationFrame(() => requestAnimationFrame(() => { tire.classList.add('on'); F('tc').classList.add('on'); }));
+}
+function allerClient(id) { const t = tunnel.offsetTop + (tunnel.offsetHeight - innerHeight) * .92; scrollTo({ top: t, behavior: 'smooth' }); setTimeout(() => choisir(id), 900); }
+c2.addEventListener('click', e => {
+  if (ps < .82) return;
+  const b = c2.getBoundingClientRect(); ptr.set((e.clientX - b.left) / b.width * 2 - 1, -(e.clientY - b.top) / b.height * 2 + 1);
+  ray.setFromCamera(ptr, cam2); const h = ray.intersectObject(murs)[0]; if (h && h.instanceId != null) choisir(murClients[h.instanceId]);
+});
+
+
+fetch('lib/logo.svg').then(r => r.text()).then(t => { F('logoBas').innerHTML = t.replace('<svg', '<svg width="100%" height="100%"').replace(/#3B5A2C/gi, '#9DBB7E'); });
+/* ===================== 3. SERVICES : le tambour ===================== */
+{
+const SV = [
+  { mot: 'Identité <em>visuelle</em>', txt: "Logo, charte, papeterie. Une marque qu'on reconnaît du premier coup d'œil, et qui tient sur tous les supports.",
+    lien: 'technique-plomberie', pieces: ['tp-logo-toutes-les-declinaisons', 'mm-logo-planche', 'tcg-charte-graphique-apercu'] },
+  { mot: 'Motion et <em>pubs vidéo</em>', txt: 'Spots, pubs animées, edits rythmés. Des vidéos qui arrêtent le pouce et font retenir ton nom.',
+    lien: 'polyfoam', pieces: ['en-video-posters-qui-parlent-17s-9x16', 'pf-pub-motion-16x9', 'mm-edit-collection-number-one-9x16'] },
+  { mot: 'Contenu <em>réseaux</em>', txt: 'Affiches, carrousels, statuts WhatsApp, catalogues. Une présence régulière, soignée, à ton image.',
+    lien: 'elite-network', pieces: ['en-affiche-chef-cuisinier-4x5', 'tp-carrousels-promo-apercu-des-3', 'tcg-affiche-halo'] },
+  { mot: 'Pubs <em>sponsorisées</em>', txt: 'Une vidéo par emplacement, aux bons formats, pour les campagnes Meta. Faites pour être vues, puis pour faire écrire.',
+    lien: 'chap-chap-food', pieces: ['tp-pub-sponso-eau-claire-9x16', 'tcg-pub-sponso-decembre-9x16', 'cc-pub-ouverture-restaurant-9x16'] },
+];
+const tout = Object.fromEntries(D.clients.flatMap(c => c.pieces.map(p => [p.id, p])));
+const sec = F('services'), tam = F('tambour'), txt = F('svTexte'), fil = F('svFil'), droite = F('svDroite');
+const PAS = 30, n = SV.length;
+SV.forEach((v, i) => { const li = document.createElement('li'); li.innerHTML = v.mot; tam.appendChild(li); fil.appendChild(document.createElement('i')); });
+const lis = [...tam.children], traits = [...fil.children];
+// les cartes : 3 par service, posees en eventail ; les autres attendent hors champ
+const cartes = SV.map((v, i) => v.pieces.map((id, k) => {
+  const p = tout[id], f = document.createElement('figure');
+  const h = k === 0 ? 62 : 44, w = Math.min(h * p.ratio, k === 0 ? 34 : 26);
+  f.style.cssText = `width:${w}vh;height:${w / p.ratio}vh;margin:${-w / p.ratio / 2}vh 0 0 ${-w / 2}vh;z-index:${3 - k}`;
+  f.innerHTML = p.kind === 'video' && k === 0 ? `<video data-src="${p.full}" poster="${p.img}" muted loop playsinline preload="none"></video>` : `<img src="${p.img}" alt="" loading="lazy">`;
+  droite.appendChild(f); return f;
+}));
+const POSE = [[0, 0, -2], [-46, 8, -9], [44, -6, 8]];   // x %, y %, rotation
+let actif = -1, ps = 0;
+function montrer(i) {
+  if (i === actif) return; const avant = actif; actif = i;
+  txt.classList.add('change');
+  setTimeout(() => { txt.innerHTML = `<p>${SV[i].txt}</p><a href="dossier.html?c=${SV[i].lien}">Voir un exemple →</a>`; txt.classList.remove('change'); }, avant < 0 ? 0 : 280);
+  traits.forEach((t, k) => t.classList.toggle('on', k === i));
+  cartes.forEach((g, j) => g.forEach((f, k) => {
+    const [x, y, r] = POSE[k], d = j - i;
+    if (d === 0) { f.style.opacity = 1; f.style.transform = `translate(${x}%, ${y}%) rotate(${r}deg)`; f.style.transitionDelay = (k * 70) + 'ms'; }
+    else { f.style.opacity = 0; f.style.transform = `translate(${x}%, ${y + (d > 0 ? 70 : -70)}%) rotate(${r + (d > 0 ? 14 : -14)}deg) scale(.9)`; f.style.transitionDelay = '0ms'; }
+    const v = f.querySelector('video'); if (v) { if (d === 0) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }
+  }));
+}
+const doux = x => x * x * (3 - 2 * x);
+function tambour(dt) {
+  const b = sec.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) return;
+  const pr = clamp(-b.top / (sec.offsetHeight - innerHeight), 0, 1), p = clamp(pr / .6, 0, 1) * (n - 1);
+  // le vert monte depuis le bas ; il couvre toujours au moins la zone ou arrive le contact (pas de bord dur, pas de vide)
+  const fl = doux(clamp((pr - .56) / .16, 0, 1)), W = innerWidth, H = innerHeight;
+  const haut = F('contact').getBoundingClientRect().top;
+  const rr = Math.max(fl * Math.hypot(W / 2, H * 1.15) * 1.02, haut < H ? Math.hypot(W / 2, H * 1.15 - Math.max(haut, -H)) + 4 : 0);
+  F('svFlot').style.clipPath = `circle(${rr.toFixed(1)}px at 50% 115%)`;
+  window.__sombreSv = rr > H * 1.05;
+  // le tambour s'arrete un moment sur chaque mot, puis tourne au suivant
+  const k = Math.floor(p), fr = p - k, cible = Math.min(n - 1, k + doux(clamp((fr - .3) / .4, 0, 1)));
+  ps += (cible - ps) * (1 - Math.exp(-dt * 7));
+  const R = tam.clientHeight * .62;
+  tam.style.transform = `translateZ(${-R}px) rotateX(${ps * PAS}deg)`;
+  lis.forEach((li, i) => { const d = i - ps;
+    li.style.transform = `rotateX(${-i * PAS}deg) translateZ(${R}px)`;
+    li.style.opacity = Math.max(0, 1 - Math.abs(d) * .62).toFixed(3); });
+  montrer(Math.round(ps));
+}
+let tt = 0;
+(function tourne(t) { const dt = Math.min(.05, (t - tt) / 1000 || .016); tt = t; tambour(dt); requestAnimationFrame(tourne); })(0);
+}
+
+/* ===================== boucle ===================== */
+function taille() { taille1(); taille2(); }
+addEventListener('resize', taille); taille();
+let t0 = performance.now();
+const visible1 = () => { const b = F('anneau').getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight; };
+function boucle(t) {
+  const dt = Math.min(.05, (t - t0) / 1000); t0 = t;
+  if (visible1() || fiche) anneau(dt);
+  couloir(dt);
+  requestAnimationFrame(boucle);
+}
+requestAnimationFrame(boucle);
+</script>
+</body>
+</html>
