@@ -1,4 +1,4 @@
-window.ATLAS={src:'media/_atlas.jpg',cols:8,rows:6,pad:0.01172,padY:0.01562};
+window.ATLAS={src:'media/_atlas.jpg',cols:8,rows:7,pad:0.01172,padY:0.01562};
 window.TCG={
  "clients": [
   {
@@ -165,6 +165,63 @@ window.TCG={
    ]
   },
   {
+   "id": "saveurs-royales",
+   "nom": "Saveurs Royales",
+   "besoin": "Une cheffe formée à Lomé qui cuisine pour Montréal, en ligne. Il lui fallait une marque complète, qui donne faim avant même de lire le menu.",
+   "secteur": "Restaurant en ligne",
+   "ville": "Montréal, Canada",
+   "livre": "Logo · Charte · Affiches · Cartes · Emballage",
+   "phrase": "Moitié cheffe, moitié reine : une coiffe qui dit tout, du logo jusqu'à la boîte.",
+   "demo": false,
+   "pieces": [
+    {
+     "id": "sr-affiche-le-piment-royal-4x5",
+     "img": "media/sr-affiche-le-piment-royal-4x5.jpg",
+     "full": "full/sr-affiche-le-piment-royal-4x5.jpg",
+     "ratio": 0.8,
+     "kind": "image",
+     "titre": "Le piment royal",
+     "cell": 15
+    },
+    {
+     "id": "sr-charte-graphique-planche",
+     "img": "media/sr-charte-graphique-planche.jpg",
+     "full": "full/sr-charte-graphique-planche.jpg",
+     "ratio": 1.3139,
+     "kind": "image",
+     "titre": "Charte graphique",
+     "cell": 16
+    },
+    {
+     "id": "sr-boite-et-cartes-simulation",
+     "img": "media/sr-boite-et-cartes-simulation.jpg",
+     "full": "full/sr-boite-et-cartes-simulation.jpg",
+     "ratio": 1.7787,
+     "kind": "image",
+     "titre": "Boîte et cartes · simulation",
+     "cell": 17
+    },
+    {
+     "id": "sr-cartes-a-garder-planche",
+     "img": "media/sr-cartes-a-garder-planche.jpg",
+     "full": "full/sr-cartes-a-garder-planche.jpg",
+     "ratio": 1.4446,
+     "kind": "image",
+     "titre": "Les cartes à garder",
+     "cell": 18
+    },
+    {
+     "id": "sr-affiche-joyeux-noel-4x5",
+     "img": "media/sr-affiche-joyeux-noel-4x5.jpg",
+     "full": "full/sr-affiche-joyeux-noel-4x5.jpg",
+     "ratio": 0.8,
+     "kind": "image",
+     "titre": "Joyeux Noël",
+     "cell": 19
+    }
+   ]
+  },
+  {
    "id": "technique-plomberie",
    "nom": "Technique Plomberie",
    "besoin": "Une entreprise de traitement de l'eau sans identité visuelle, ni supports pour expliquer simplement ses services aux familles.",
@@ -181,7 +238,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub sponso eau claire · 9x16",
-     "cell": 15
+     "cell": 20
     },
     {
      "id": "tp-short-fini-les-bonbonnes-9x16",
@@ -190,7 +247,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Short fini les bonbonnes · 9x16",
-     "cell": 16
+     "cell": 21
     },
     {
      "id": "tp-logo-toutes-les-declinaisons",
@@ -199,7 +256,7 @@ window.TCG={
      "ratio": 1.32,
      "kind": "image",
      "titre": "Logo · toutes les declinaisons",
-     "cell": 17
+     "cell": 22
     },
     {
      "id": "tp-charte-graphique-apercu",
@@ -208,7 +265,7 @@ window.TCG={
      "ratio": 1.3043,
      "kind": "image",
      "titre": "Charte graphique · apercu",
-     "cell": 18
+     "cell": 23
     },
     {
      "id": "tp-flyer-a5-apercu",
@@ -217,7 +274,7 @@ window.TCG={
      "ratio": 1.4286,
      "kind": "image",
      "titre": "Flyer A5 · apercu",
-     "cell": 19
+     "cell": 24
     },
     {
      "id": "tp-carrousels-promo-apercu-des-3",
@@ -226,7 +283,7 @@ window.TCG={
      "ratio": 0.8946,
      "kind": "image",
      "titre": "Carrousels promo · apercu des 3",
-     "cell": 20
+     "cell": 25
     },
     {
      "id": "tp-affiches-statut-apercu-telephones",
@@ -235,7 +292,58 @@ window.TCG={
      "ratio": 1.689,
      "kind": "image",
      "titre": "Affiches statut · apercu telephones",
-     "cell": 21
+     "cell": 26
+    }
+   ]
+  },
+  {
+   "id": "eclosion-d-afrique",
+   "nom": "Éclosion d'Afrique",
+   "besoin": "Une entreprise agricole avec un grand but : nourrir le continent par ses propres moyens. Il fallait un logo qui le dise d'un seul regard.",
+   "secteur": "Élevage, maraîchage et formation",
+   "ville": "Togo",
+   "livre": "Logo",
+   "phrase": "Un lettrage dessiné sur mesure : on lit le nom, et l'Afrique sort de l'œuf.",
+   "demo": false,
+   "pieces": [
+    {
+     "id": "ea-logo-fond-jaune",
+     "img": "media/ea-logo-fond-jaune.jpg",
+     "full": "full/ea-logo-fond-jaune.jpg",
+     "ratio": 1.5,
+     "kind": "image",
+     "titre": "Le lettrage",
+     "cell": 27
+    }
+   ]
+  },
+  {
+   "id": "pablo-league",
+   "nom": "Pablo League",
+   "besoin": "Un tournoi de fin d'année avec six équipes. Il fallait annoncer chaque match, puis afficher les résultats, au rythme du terrain.",
+   "secteur": "Tournoi de football",
+   "ville": "Anié, Togo",
+   "livre": "Affiches du tournoi, des matchs et des résultats",
+   "phrase": "Petit poteau, grand tournoi : une seule direction, du premier match au score final.",
+   "demo": false,
+   "pieces": [
+    {
+     "id": "pb-affiche-du-tournoi-4x5",
+     "img": "media/pb-affiche-du-tournoi-4x5.jpg",
+     "full": "full/pb-affiche-du-tournoi-4x5.jpg",
+     "ratio": 0.8,
+     "kind": "image",
+     "titre": "L'affiche du tournoi",
+     "cell": 28
+    },
+    {
+     "id": "pb-affiche-de-resultat-4x5",
+     "img": "media/pb-affiche-de-resultat-4x5.jpg",
+     "full": "full/pb-affiche-de-resultat-4x5.jpg",
+     "ratio": 0.8,
+     "kind": "image",
+     "titre": "L'affiche de résultat",
+     "cell": 29
     }
    ]
   },
@@ -256,7 +364,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub placement chef cuisinier · 25s · 9x16",
-     "cell": 22
+     "cell": 30
     },
     {
      "id": "en-video-posters-qui-parlent-17s-9x16",
@@ -265,7 +373,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Video posters qui parlent · 17s · 9x16",
-     "cell": 23
+     "cell": 31
     },
     {
      "id": "en-affiche-chef-cuisinier-4x5",
@@ -274,7 +382,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche chef cuisinier · 4x5",
-     "cell": 24
+     "cell": 32
     },
     {
      "id": "en-carrousel-service-chef-slide-01",
@@ -283,7 +391,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Carrousel service chef · slide 01",
-     "cell": 25
+     "cell": 33
     }
    ]
   },
@@ -304,7 +412,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub ouverture restaurant · 9x16",
-     "cell": 26
+     "cell": 34
     }
    ]
   },
@@ -325,7 +433,7 @@ window.TCG={
      "ratio": 1.7778,
      "kind": "video",
      "titre": "Pub motion · 16x9",
-     "cell": 27
+     "cell": 35
     }
    ]
   },
@@ -346,7 +454,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub marque · 9x16",
-     "cell": 28
+     "cell": 36
     },
     {
      "id": "as-logo-la-jarre-planche",
@@ -355,7 +463,7 @@ window.TCG={
      "ratio": 4.6809,
      "kind": "image",
      "titre": "Logo la jarre · planche",
-     "cell": 29
+     "cell": 37
     },
     {
      "id": "as-catalogue-apercu-des-pages",
@@ -364,7 +472,7 @@ window.TCG={
      "ratio": 1.4041,
      "kind": "image",
      "titre": "Catalogue · apercu des pages",
-     "cell": 30
+     "cell": 38
     },
     {
      "id": "as-catalogue-page-03-gamme",
@@ -373,7 +481,7 @@ window.TCG={
      "ratio": 1.4145,
      "kind": "image",
      "titre": "Catalogue · page 03 gamme",
-     "cell": 31
+     "cell": 39
     }
    ]
   },
@@ -394,7 +502,7 @@ window.TCG={
      "ratio": 1.1585,
      "kind": "image",
      "titre": "Affiches · apercu des 7",
-     "cell": 32
+     "cell": 40
     }
    ]
   },
@@ -415,7 +523,7 @@ window.TCG={
      "ratio": 1.0,
      "kind": "image",
      "titre": "Flocage cinq maillots",
-     "cell": 33
+     "cell": 41
     },
     {
      "id": "fp-cartes-psn-planche",
@@ -424,7 +532,7 @@ window.TCG={
      "ratio": 2.1077,
      "kind": "image",
      "titre": "Cartes PSN · planche",
-     "cell": 34
+     "cell": 42
     }
    ]
   },
@@ -446,7 +554,7 @@ window.TCG={
      "kind": "video",
      "titre": "Chacun son métier",
      "credit": "Musique : « Samba », prod. Juni Quickly",
-     "cell": 35
+     "cell": 43
     },
     {
      "id": "tcg-pub-sponso-decembre-9x16",
@@ -455,7 +563,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub sponso decembre · 9x16",
-     "cell": 36
+     "cell": 44
     },
     {
      "id": "tcg-pub-20s-typo-verte-9x16",
@@ -464,7 +572,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub 20s typo verte · 9x16",
-     "cell": 37
+     "cell": 45
     },
     {
      "id": "tcg-pub-20s-flux-automatisation-16x9",
@@ -473,7 +581,7 @@ window.TCG={
      "ratio": 1.7778,
      "kind": "video",
      "titre": "Pub 20s flux automatisation · 16x9",
-     "cell": 38
+     "cell": 46
     },
     {
      "id": "tcg-signature-animee-orbite-9x16",
@@ -482,7 +590,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Signature animee orbite · 9x16",
-     "cell": 39
+     "cell": 47
     },
     {
      "id": "tcg-signature-animee-cut-9x16",
@@ -491,7 +599,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Signature animee cut · 9x16",
-     "cell": 40
+     "cell": 48
     },
     {
      "id": "tcg-logo-toutes-les-declinaisons",
@@ -500,7 +608,7 @@ window.TCG={
      "ratio": 2.439,
      "kind": "image",
      "titre": "Logo · toutes les declinaisons",
-     "cell": 41
+     "cell": 49
     },
     {
      "id": "tcg-charte-graphique-apercu",
@@ -509,7 +617,7 @@ window.TCG={
      "ratio": 1.0465,
      "kind": "image",
      "titre": "Charte graphique · apercu",
-     "cell": 42
+     "cell": 50
     },
     {
      "id": "tcg-carrousel-les-grilles-du-designer-planche",
@@ -518,7 +626,7 @@ window.TCG={
      "ratio": 2.0,
      "kind": "image",
      "titre": "Carrousel les grilles du designer · planche",
-     "cell": 43
+     "cell": 51
     },
     {
      "id": "tcg-affiche-halo",
@@ -527,7 +635,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche halo",
-     "cell": 44
+     "cell": 52
     },
     {
      "id": "tcg-affiche-pli",
@@ -536,7 +644,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche pli",
-     "cell": 45
+     "cell": 53
     },
     {
      "id": "tcg-deux-boutiques-9x16",
@@ -546,7 +654,7 @@ window.TCG={
      "kind": "video",
      "titre": "Deux boutiques",
      "credit": "Musique : « Samba », prod. Juni Quickly",
-     "cell": 46
+     "cell": 54
     },
     {
      "id": "tcg-il-se-debat-9x16",
@@ -556,7 +664,7 @@ window.TCG={
      "kind": "video",
      "titre": "Il se débat",
      "credit": "Musique : « Samba », prod. Juni Quickly",
-     "cell": 47
+     "cell": 55
     }
    ]
   }
