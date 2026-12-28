@@ -2,6 +2,56 @@ window.ATLAS={src:'media/_atlas.jpg',cols:8,rows:6,pad:0.01172,padY:0.01562};
 window.TCG={
  "clients": [
   {
+   "id": "koba-btp",
+   "nom": "Koba BTP",
+   "besoin": "Une entreprise de BTP qui ouvre ses nouveaux bureaux et veut une image haut de gamme, partout où on la voit.",
+   "secteur": "BTP et génie civil",
+   "ville": "Lomé, Togo",
+   "livre": "Logo · Charte · Enseigne · Films",
+   "phrase": "Du logo à l'enseigne, de la charte aux films : une seule image, de A à Z.",
+   "demo": false,
+   "pieces": [
+    {
+     "id": "kb-ouverture-des-bureaux-9x16",
+     "img": "media/kb-ouverture-des-bureaux-9x16.jpg",
+     "full": "full/kb-ouverture-des-bureaux-9x16.mp4",
+     "ratio": 0.5625,
+     "kind": "video",
+     "titre": "L'ouverture des bureaux",
+     "credit": "Musique : « Samba », prod. Juni Quickly",
+     "cell": 0
+    },
+    {
+     "id": "kb-le-pont-9x16",
+     "img": "media/kb-le-pont-9x16.jpg",
+     "full": "full/kb-le-pont-9x16.mp4",
+     "ratio": 0.5625,
+     "kind": "video",
+     "titre": "Le pont",
+     "credit": "Musique : « Samba », prod. Juni Quickly",
+     "cell": 1
+    },
+    {
+     "id": "kb-charte-graphique-planche",
+     "img": "media/kb-charte-graphique-planche.jpg",
+     "full": "full/kb-charte-graphique-planche.jpg",
+     "ratio": 1.3139,
+     "kind": "image",
+     "titre": "Charte graphique",
+     "cell": 2
+    },
+    {
+     "id": "kb-enseigne-simulation",
+     "img": "media/kb-enseigne-simulation.jpg",
+     "full": "full/kb-enseigne-simulation.jpg",
+     "ratio": 1.7787,
+     "kind": "image",
+     "titre": "Enseigne · simulation sur la façade",
+     "cell": 3
+    }
+   ]
+  },
+  {
    "id": "mains-merveilles",
    "nom": "Mains & Merveilles",
    "besoin": "Une créatrice gabonaise : mode, accessoires en raphia et cauris, déco d'événements. Des pièces faites main de grande qualité, mais une com qui ne montrait pas ce niveau.",
@@ -18,7 +68,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Spot mosaique 4 looks · 9x16",
-     "cell": 0
+     "cell": 4
     },
     {
      "id": "mm-edit-collection-number-one-9x16",
@@ -27,7 +77,8 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Edit collection Number One · 9x16",
-     "cell": 1
+     "muet": true,
+     "cell": 5
     },
     {
      "id": "mm-penderie-en-ligne-smokings-9x16",
@@ -36,7 +87,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Penderie en ligne smokings · 9x16",
-     "cell": 2
+     "cell": 6
     },
     {
      "id": "mm-catalogue-smoking-cauris-9x16",
@@ -45,7 +96,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Catalogue · smoking cauris · 9x16",
-     "cell": 3
+     "cell": 7
     },
     {
      "id": "mm-catalogue-video-planche-des-31-articles",
@@ -54,7 +105,7 @@ window.TCG={
      "ratio": 1.125,
      "kind": "image",
      "titre": "Catalogue video · planche des 31 articles",
-     "cell": 4
+     "cell": 8
     },
     {
      "id": "mm-logo-planche",
@@ -63,7 +114,7 @@ window.TCG={
      "ratio": 1.5,
      "kind": "image",
      "titre": "Logo · planche",
-     "cell": 5
+     "cell": 9
     },
     {
      "id": "mm-affiche-c-smoking-raphia",
@@ -72,7 +123,7 @@ window.TCG={
      "ratio": 0.5626,
      "kind": "image",
      "titre": "Affiche C smoking raphia",
-     "cell": 6
+     "cell": 10
     },
     {
      "id": "mm-catalogue-apercu-des-pages",
@@ -81,7 +132,7 @@ window.TCG={
      "ratio": 1.0393,
      "kind": "image",
      "titre": "Catalogue · apercu des pages",
-     "cell": 7
+     "cell": 11
     },
     {
      "id": "mm-carrousel-avant-apres-photos-planche",
@@ -90,7 +141,26 @@ window.TCG={
      "ratio": 1.6022,
      "kind": "image",
      "titre": "Carrousel avant apres photos · planche",
-     "cell": 8
+     "cell": 12
+    },
+    {
+     "id": "mm-trois-regards-9x16",
+     "img": "media/mm-trois-regards-9x16.jpg",
+     "full": "full/mm-trois-regards-9x16.mp4",
+     "ratio": 0.5625,
+     "kind": "video",
+     "titre": "Trois regards",
+     "muet": true,
+     "cell": 13
+    },
+    {
+     "id": "mm-carrousel-sapin-planche",
+     "img": "media/mm-carrousel-sapin-planche.jpg",
+     "full": "full/mm-carrousel-sapin-planche.jpg",
+     "ratio": 0.8547,
+     "kind": "image",
+     "titre": "Carrousel sapin",
+     "cell": 14
     }
    ]
   },
@@ -111,7 +181,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub sponso eau claire · 9x16",
-     "cell": 9
+     "cell": 15
     },
     {
      "id": "tp-short-fini-les-bonbonnes-9x16",
@@ -120,7 +190,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Short fini les bonbonnes · 9x16",
-     "cell": 10
+     "cell": 16
     },
     {
      "id": "tp-logo-toutes-les-declinaisons",
@@ -129,7 +199,7 @@ window.TCG={
      "ratio": 1.32,
      "kind": "image",
      "titre": "Logo · toutes les declinaisons",
-     "cell": 11
+     "cell": 17
     },
     {
      "id": "tp-charte-graphique-apercu",
@@ -138,7 +208,7 @@ window.TCG={
      "ratio": 1.3043,
      "kind": "image",
      "titre": "Charte graphique · apercu",
-     "cell": 12
+     "cell": 18
     },
     {
      "id": "tp-flyer-a5-apercu",
@@ -147,7 +217,7 @@ window.TCG={
      "ratio": 1.4286,
      "kind": "image",
      "titre": "Flyer A5 · apercu",
-     "cell": 13
+     "cell": 19
     },
     {
      "id": "tp-carrousels-promo-apercu-des-3",
@@ -156,7 +226,7 @@ window.TCG={
      "ratio": 0.8946,
      "kind": "image",
      "titre": "Carrousels promo · apercu des 3",
-     "cell": 14
+     "cell": 20
     },
     {
      "id": "tp-affiches-statut-apercu-telephones",
@@ -165,7 +235,7 @@ window.TCG={
      "ratio": 1.689,
      "kind": "image",
      "titre": "Affiches statut · apercu telephones",
-     "cell": 15
+     "cell": 21
     }
    ]
   },
@@ -186,7 +256,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub placement chef cuisinier · 25s · 9x16",
-     "cell": 16
+     "cell": 22
     },
     {
      "id": "en-video-posters-qui-parlent-17s-9x16",
@@ -195,7 +265,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Video posters qui parlent · 17s · 9x16",
-     "cell": 17
+     "cell": 23
     },
     {
      "id": "en-affiche-chef-cuisinier-4x5",
@@ -204,7 +274,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche chef cuisinier · 4x5",
-     "cell": 18
+     "cell": 24
     },
     {
      "id": "en-carrousel-service-chef-slide-01",
@@ -213,7 +283,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Carrousel service chef · slide 01",
-     "cell": 19
+     "cell": 25
     }
    ]
   },
@@ -234,7 +304,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub ouverture restaurant · 9x16",
-     "cell": 20
+     "cell": 26
     }
    ]
   },
@@ -255,28 +325,7 @@ window.TCG={
      "ratio": 1.7778,
      "kind": "video",
      "titre": "Pub motion · 16x9",
-     "cell": 21
-    }
-   ]
-  },
-  {
-   "id": "koba-btp",
-   "nom": "Koba BTP",
-   "besoin": "Une entreprise de BTP qui se refait une image haut de gamme et veut montrer l'énergie de ses chantiers.",
-   "secteur": "BTP et génie civil",
-   "ville": "Lomé, Togo",
-   "livre": "Edit vidéo des chantiers",
-   "phrase": "Le chantier au rythme du beat.",
-   "demo": false,
-   "pieces": [
-    {
-     "id": "kb-edit-drill-chantiers-9x16",
-     "img": "media/kb-edit-drill-chantiers-9x16.jpg",
-     "full": "full/kb-edit-drill-chantiers-9x16.mp4",
-     "ratio": 0.5625,
-     "kind": "video",
-     "titre": "Edit drill chantiers · 9x16",
-     "cell": 22
+     "cell": 27
     }
    ]
   },
@@ -297,7 +346,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub marque · 9x16",
-     "cell": 23
+     "cell": 28
     },
     {
      "id": "as-logo-la-jarre-planche",
@@ -306,7 +355,7 @@ window.TCG={
      "ratio": 4.6809,
      "kind": "image",
      "titre": "Logo la jarre · planche",
-     "cell": 24
+     "cell": 29
     },
     {
      "id": "as-catalogue-apercu-des-pages",
@@ -315,7 +364,7 @@ window.TCG={
      "ratio": 1.4041,
      "kind": "image",
      "titre": "Catalogue · apercu des pages",
-     "cell": 25
+     "cell": 30
     },
     {
      "id": "as-catalogue-page-03-gamme",
@@ -324,7 +373,7 @@ window.TCG={
      "ratio": 1.4145,
      "kind": "image",
      "titre": "Catalogue · page 03 gamme",
-     "cell": 26
+     "cell": 31
     }
    ]
   },
@@ -345,7 +394,7 @@ window.TCG={
      "ratio": 1.1585,
      "kind": "image",
      "titre": "Affiches · apercu des 7",
-     "cell": 27
+     "cell": 32
     }
    ]
   },
@@ -366,7 +415,7 @@ window.TCG={
      "ratio": 1.0,
      "kind": "image",
      "titre": "Flocage cinq maillots",
-     "cell": 28
+     "cell": 33
     },
     {
      "id": "fp-cartes-psn-planche",
@@ -375,7 +424,7 @@ window.TCG={
      "ratio": 2.1077,
      "kind": "image",
      "titre": "Cartes PSN · planche",
-     "cell": 29
+     "cell": 34
     }
    ]
   },
@@ -390,13 +439,23 @@ window.TCG={
    "demo": false,
    "pieces": [
     {
+     "id": "tcg-chacun-son-metier-9x16",
+     "img": "media/tcg-chacun-son-metier-9x16.jpg",
+     "full": "full/tcg-chacun-son-metier-9x16.mp4",
+     "ratio": 0.5625,
+     "kind": "video",
+     "titre": "Chacun son métier",
+     "credit": "Musique : « Samba », prod. Juni Quickly",
+     "cell": 35
+    },
+    {
      "id": "tcg-pub-sponso-decembre-9x16",
      "img": "media/tcg-pub-sponso-decembre-9x16.jpg",
      "full": "full/tcg-pub-sponso-decembre-9x16.mp4",
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub sponso decembre · 9x16",
-     "cell": 30
+     "cell": 36
     },
     {
      "id": "tcg-pub-20s-typo-verte-9x16",
@@ -405,7 +464,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Pub 20s typo verte · 9x16",
-     "cell": 31
+     "cell": 37
     },
     {
      "id": "tcg-pub-20s-flux-automatisation-16x9",
@@ -414,7 +473,7 @@ window.TCG={
      "ratio": 1.7778,
      "kind": "video",
      "titre": "Pub 20s flux automatisation · 16x9",
-     "cell": 32
+     "cell": 38
     },
     {
      "id": "tcg-signature-animee-orbite-9x16",
@@ -423,7 +482,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Signature animee orbite · 9x16",
-     "cell": 33
+     "cell": 39
     },
     {
      "id": "tcg-signature-animee-cut-9x16",
@@ -432,7 +491,7 @@ window.TCG={
      "ratio": 0.5625,
      "kind": "video",
      "titre": "Signature animee cut · 9x16",
-     "cell": 34
+     "cell": 40
     },
     {
      "id": "tcg-logo-toutes-les-declinaisons",
@@ -441,7 +500,7 @@ window.TCG={
      "ratio": 2.439,
      "kind": "image",
      "titre": "Logo · toutes les declinaisons",
-     "cell": 35
+     "cell": 41
     },
     {
      "id": "tcg-charte-graphique-apercu",
@@ -450,7 +509,7 @@ window.TCG={
      "ratio": 1.0465,
      "kind": "image",
      "titre": "Charte graphique · apercu",
-     "cell": 36
+     "cell": 42
     },
     {
      "id": "tcg-carrousel-les-grilles-du-designer-planche",
@@ -459,7 +518,7 @@ window.TCG={
      "ratio": 2.0,
      "kind": "image",
      "titre": "Carrousel les grilles du designer · planche",
-     "cell": 37
+     "cell": 43
     },
     {
      "id": "tcg-affiche-halo",
@@ -468,7 +527,7 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche halo",
-     "cell": 38
+     "cell": 44
     },
     {
      "id": "tcg-affiche-pli",
@@ -477,102 +536,121 @@ window.TCG={
      "ratio": 0.8,
      "kind": "image",
      "titre": "Affiche pli",
-     "cell": 39
-    }
-   ]
-  },
-  {
-   "id": "veto-negoces",
-   "nom": "Véto-Négoces",
-   "besoin": "Une vidéo faite de notre propre initiative pour montrer à Véto-Négoces ce que sa communication pourrait devenir.",
-   "secteur": "Santé et aliment animal",
-   "ville": "Cinkassé, Togo",
-   "livre": "Vidéos motion",
-   "phrase": "Des vidéos choc qui parlent aux éleveurs, dans leur langage.",
-   "demo": true,
-   "pieces": [
-    {
-     "id": "vn-video-motion-cinq-choses-9x16",
-     "img": "media/vn-video-motion-cinq-choses-9x16.jpg",
-     "full": "full/vn-video-motion-cinq-choses-9x16.mp4",
-     "ratio": 0.5625,
-     "kind": "video",
-     "titre": "Video motion cinq choses · 9x16",
-     "cell": 40
+     "cell": 45
     },
     {
-     "id": "vn-pub-aliment-volailles-9x16",
-     "img": "media/vn-pub-aliment-volailles-9x16.jpg",
-     "full": "full/vn-pub-aliment-volailles-9x16.mp4",
+     "id": "tcg-deux-boutiques-9x16",
+     "img": "media/tcg-deux-boutiques-9x16.jpg",
+     "full": "full/tcg-deux-boutiques-9x16.mp4",
      "ratio": 0.5625,
      "kind": "video",
-     "titre": "Pub aliment volailles · 9x16",
-     "cell": 41
-    }
-   ]
-  },
-  {
-   "id": "senami",
-   "nom": "SENAMI",
-   "besoin": "Une pub test faite de notre propre initiative pour présenter la gamme SENAMI.",
-   "secteur": "Compléments alimentaires",
-   "ville": "Lomé, Togo",
-   "livre": "Pub UGC",
-   "phrase": "Une pub au format UGC, naturelle et proche, pour les réseaux.",
-   "demo": true,
-   "pieces": [
+     "titre": "Deux boutiques",
+     "credit": "Musique : « Samba », prod. Juni Quickly",
+     "cell": 46
+    },
     {
-     "id": "sn-pub-ugc-5-boites-9x16",
-     "img": "media/sn-pub-ugc-5-boites-9x16.jpg",
-     "full": "full/sn-pub-ugc-5-boites-9x16.mp4",
+     "id": "tcg-il-se-debat-9x16",
+     "img": "media/tcg-il-se-debat-9x16.jpg",
+     "full": "full/tcg-il-se-debat-9x16.mp4",
      "ratio": 0.5625,
      "kind": "video",
-     "titre": "Pub UGC 5 boites · 9x16",
-     "cell": 42
+     "titre": "Il se débat",
+     "credit": "Musique : « Samba », prod. Juni Quickly",
+     "cell": 47
     }
    ]
   }
  ],
  "ring": [
   {
-   "src": "ring/01.mp4",
-   "piece": "tcg-pub-sponso-decembre-9x16",
+   "src": "ring/kb-ouverture-des-bureaux-9x16.mp4",
+   "piece": "kb-ouverture-des-bureaux-9x16",
+   "client": "koba-btp"
+  },
+  {
+   "src": "ring/tcg-chacun-son-metier-9x16.mp4",
+   "piece": "tcg-chacun-son-metier-9x16",
    "client": "tcg"
   },
   {
-   "src": "ring/02.mp4",
+   "src": "ring/tp-pub-sponso-eau-claire-9x16.mp4",
    "piece": "tp-pub-sponso-eau-claire-9x16",
    "client": "technique-plomberie"
   },
   {
-   "src": "ring/03.mp4",
+   "src": "ring/mm-edit-collection-number-one-9x16.mp4",
    "piece": "mm-edit-collection-number-one-9x16",
    "client": "mains-merveilles"
   },
   {
-   "src": "ring/04.mp4",
+   "src": "ring/mm-penderie-en-ligne-smokings-9x16.mp4",
    "piece": "mm-penderie-en-ligne-smokings-9x16",
    "client": "mains-merveilles"
   },
   {
-   "src": "ring/05.mp4",
+   "src": "ring/en-video-posters-qui-parlent-17s-9x16.mp4",
    "piece": "en-video-posters-qui-parlent-17s-9x16",
    "client": "elite-network"
   },
   {
-   "src": "ring/06.mp4",
+   "src": "ring/cc-pub-ouverture-restaurant-9x16.mp4",
    "piece": "cc-pub-ouverture-restaurant-9x16",
    "client": "chap-chap-food"
   },
   {
-   "src": "ring/07.mp4",
+   "src": "ring/pf-pub-motion-16x9.mp4",
    "piece": "pf-pub-motion-16x9",
    "client": "polyfoam"
-  },
-  {
-   "src": "ring/08.mp4",
-   "piece": "kb-edit-drill-chantiers-9x16",
-   "client": "koba-btp"
   }
- ]
+ ],
+ "az": {
+  "az-logo": {
+   "id": "az-logo",
+   "img": "media/az-logo.jpg",
+   "ratio": 1.7799,
+   "kind": "image"
+  },
+  "az-idee": {
+   "id": "az-idee",
+   "img": "media/az-idee.jpg",
+   "ratio": 1.7799,
+   "kind": "image"
+  },
+  "az-couleurs": {
+   "id": "az-couleurs",
+   "img": "media/az-couleurs.jpg",
+   "ratio": 1.7799,
+   "kind": "image"
+  },
+  "az-gilet": {
+   "id": "az-gilet",
+   "img": "media/az-gilet.jpg",
+   "ratio": 1.7915,
+   "kind": "image"
+  },
+  "az-camion": {
+   "id": "az-camion",
+   "img": "media/az-camion.jpg",
+   "ratio": 1.7915,
+   "kind": "image"
+  },
+  "az-palissade": {
+   "id": "az-palissade",
+   "img": "media/az-palissade.jpg",
+   "ratio": 1.7915,
+   "kind": "image"
+  },
+  "az-papeterie": {
+   "id": "az-papeterie",
+   "img": "media/az-papeterie.jpg",
+   "ratio": 1.7915,
+   "kind": "image"
+  },
+  "az-casque": {
+   "id": "az-casque",
+   "img": "media/az-casque.jpg",
+   "ratio": 1.7915,
+   "kind": "image"
+  }
+ }
 };

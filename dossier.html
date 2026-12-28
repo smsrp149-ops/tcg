@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dossier · TCG · Ta com Global</title>
-<meta name="description" content="Agence de communication à Lomé : identités visuelles, pubs vidéo, motion design et contenus réseaux.">
+<meta name="description" content="Ta marque, de A à Z. Communication globale et rebranding, à Lomé et partout ailleurs.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="TCG · Ta com Global · Dossier client">
-<meta property="og:description" content="Agence de communication à Lomé : identités visuelles, pubs vidéo, motion design et contenus réseaux.">
+<meta property="og:description" content="Ta marque, de A à Z. Communication globale et rebranding, à Lomé et partout ailleurs.">
 <meta property="og:image" content="https://smsrp149-ops.github.io/tcg/lib/partage.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -56,6 +56,7 @@ dt{color:var(--gris)}dd{margin:0;font-weight:500}
  background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:6px 11px;border-radius:99px}
 .piece figcaption{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:10px 2px 0;color:#3a3934}
 .piece figcaption i{font-style:normal;color:var(--gris);font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.credit{display:block;font-size:11px;color:var(--gris);margin-top:2px}
 /* suivant + contact */
 .suivant{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:center;background:var(--profond);color:#fff;padding:80px 6vw;text-decoration:none}
 .suivant small{font-size:11px;letter-spacing:.16em;color:#a9b99a;text-transform:uppercase}
@@ -93,7 +94,7 @@ footer{padding:0 6vw 40px;display:flex;justify-content:space-between;font-size:1
 <body>
 <header class="tete">
  <a href="index.html" aria-label="TCG, accueil"><span class="logo" id="logo"></span></a>
- <nav><a href="index.html#tunnel">← Réalisations</a><a href="index.html#services">Services</a><a href="#contact">Contact</a></nav>
+ <nav><a href="index.html#tunnel">← Réalisations</a><a href="index.html#services">De A à Z</a><a href="#contact">Contact</a></nav>
 </header>
 <a class="wa" href="https://wa.me/22872059870" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
@@ -125,11 +126,11 @@ const vids = c.pieces.filter(p => p.kind === 'video'), imgs = c.pieces.filter(p 
 const une = vids[0] || imgs[0];
 const ordre = [...vids, ...imgs];
 const type = p => p.kind === 'video' ? 'Vidéo' : /logo/i.test(p.id) ? 'Logo' : /charte/i.test(p.id) ? 'Charte' : /carrousel/i.test(p.id) ? 'Carrousel' :
-  /catalogue/i.test(p.id) ? 'Catalogue' : /flyer/i.test(p.id) ? 'Flyer' : /affiche/i.test(p.id) ? 'Affiche' : 'Visuel';
+  /catalogue/i.test(p.id) ? 'Catalogue' : /flyer/i.test(p.id) ? 'Flyer' : /affiche/i.test(p.id) ? 'Affiche' : /enseigne/i.test(p.id) ? 'Enseigne' : 'Visuel';
 const joli = t => t.replace(/\b\d+x\d+\b/g, '').replace(/\s+/g, ' ').replace(/ · $/, '').trim();
 
 const uneMedia = une.kind === 'video'
-  ? `<video id="uneV" src="${une.full}" poster="${une.img}" muted loop playsinline autoplay preload="metadata"></video><button class="son" id="son" >Activer le son</button>`
+  ? `<video id="uneV" src="${une.full}" poster="${une.img}" muted loop playsinline autoplay preload="metadata"></video>${une.muet ? '' : '<button class="son" id="son">Activer le son</button>'}`
   : `<img src="${une.full}" alt="">`;
 const largeur = une.ratio >= 1 ? 'min(100%, 680px)' : `min(100%, calc(78vh * ${une.ratio}))`;
 
@@ -153,7 +154,7 @@ document.getElementById('page').innerHTML = `
    <div class="m" style="aspect-ratio:${p.ratio}">
     ${p.kind === 'video' ? `<video data-src="${p.full}" poster="${p.img}" muted loop playsinline preload="none"></video><span class="lire">▶ Lire</span>` : `<img src="${p.full}" loading="lazy" alt="${esc(joli(p.titre))}">`}
    </div>
-   <figcaption>${esc(joli(p.titre))}<i>${type(p)}</i></figcaption>
+   <figcaption><span>${esc(joli(p.titre))}${p.credit ? `<small class="credit">${esc(p.credit)}</small>` : ''}</span><i>${type(p)}</i></figcaption>
   </figure>`).join('')}
  </div>
 </section>
@@ -185,7 +186,7 @@ let cur = -1;
 function ouvrir(k) {
   cur = (k + ordre.length) % ordre.length; const p = ordre[cur];
   lbc.innerHTML = p.kind === 'video' ? `<video src="${p.full}" controls autoplay playsinline></video>` : `<img src="${p.full}" alt="">`;
-  lbl.textContent = `${pad(cur + 1)} / ${pad(ordre.length)} · ${joli(p.titre)}`;
+  lbl.textContent = `${pad(cur + 1)} / ${pad(ordre.length)} · ${joli(p.titre)}${p.credit ? ' · ' + p.credit : ''}`;
   lb.classList.add('on'); document.body.style.overflow = 'hidden';
   if (uneV) uneV.pause();
 }
